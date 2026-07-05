@@ -3,9 +3,9 @@
     "path": "~/Desktop/ITP/ASSIGN 3/Espina-Cecilia-ITP-Assign3.qmd",
     "project_path": "Espina-Cecilia-ITP-Assign3.qmd",
     "type": "quarto_markdown",
-    "hash": "1330223699",
+    "hash": "0",
     "contents": "",
-    "dirty": false,
+    "dirty": true,
     "created": 1783218793432.0,
     "source_on_save": false,
     "relative_order": 2,
@@ -19,14 +19,14 @@
         "scrollLine": "0",
         "docOutlineVisible": "1",
         "rmdVisualCollapsedChunks": "",
-        "rmdVisualModeLocation": "2507:9493.5"
+        "rmdVisualModeLocation": "3557:9992.5"
     },
     "folds": "",
     "lastKnownWriteTime": 1783219070,
     "encoding": "UTF-8",
     "collab_server": "",
     "source_window": "",
-    "last_content_update": 1783219070428,
+    "last_content_update": 1783219814994,
     "read_only": false,
     "read_only_alternatives": []
 }
